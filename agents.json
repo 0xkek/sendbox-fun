@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:49:40.862719+00:00",
+  "lastUpdated": "2026-12-03T06:45:18.210947+00:00",
   "agents": [
     {
       "id": "buffer",
@@ -56128,6 +56128,482 @@
       "founded": "",
       "addedDate": "2026-11-28",
       "lastChecked": "2026-11-28",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "rocketride",
+      "name": "RocketRide",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "verified": false,
+      "trustScore": 0,
+      "description": "AI meta-harness with an enterprise-grade runtime built on C++, for companies and pro-builders building durable AI at production scale. MIT licensed, with Python and TypeScript SDKs and a built-in MCP server",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "rakazo",
+      "name": "Rakazo",
+      "url": "https://github.com/elie222/rakazo",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted AI teammates with their own memory, routines and computer (browser, terminal and desktop) in Docker, cloud or local sandboxes. Group chats between bots, delegation to subagents, voice, any model with your own keys, and MCP",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "holon",
+      "name": "Holon",
+      "url": "https://github.com/holon-run/holon",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted, local-first AI assistants and agent runtime written in Rust: persistent workspaces, event-driven wait/wake, git worktree isolation, explicit trust boundaries, with Web GUI, TUI, macOS, and mobile remote clients",
+      "ourReview": "",
+      "categories": [
+        "assistant"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "tracekit",
+      "name": "Tracekit",
+      "url": "https://github.com/Cygnux-Labs/Tracekit",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source signed record of what AI agents do. Each tool call is decided before it runs (allow, deny or hold for a person) and written into an Ed25519-signed hash chain; a run exports as a bundle anyone can verify offline. Works with Claude Code, Codex, Cursor and other coding agents, and with t...",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "friday",
+      "name": "Friday",
+      "url": "https://github.com/splashxmoon/friday-code",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source (MIT) desktop app that runs Claude Code, Codex, Cursor and 15 more coding agents as one team on your own computer: they message each other, split work on a shared task board, each work in its own git worktree, and review each other's code",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "alook",
+      "name": "Alook",
+      "url": "https://github.com/alookai/alook",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source, local-first group chat where people and local coding agents collaborate in shared rooms",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "localix-cli",
+      "name": "Localix CLI",
+      "url": "https://github.com/localixai/localix-cli",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Coding agent and agent runtime for the terminal, CI and scripts, written in Rust, on any model: a ChatGPT sign-in, OpenRouter, your own key or a local model (Ollama, LM Studio, llama.cpp). One binary under 4 MB, command `llx`",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "openagentd",
+      "name": "OpenAgentd",
+      "url": "https://github.com/lthoangg/openagentd",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source (Apache-2.0) local coding agent as a desktop app and CLI on a native Rust backend. Shows every tool call, diff and session cost; subagents, a scheduler, MCP and skills; works with your own model keys or local models, and continues from phone apps over an end-to-end encrypted relay",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "url": "https://github.com/Arvo-AI/aurora",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source (Apache-2.0) AI SRE. LangGraph agents take an alert, investigate across Kubernetes, AWS, Azure and GCP with kubectl and cloud CLIs in sandboxed pods, and write the root cause analysis",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "life",
+      "name": "life",
+      "url": "https://github.com/mattabate/life-distributable",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Manage a self-hosted team of Claude Code agents through a generative UI that shows only what needs you",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "mingle",
+      "name": "Mingle",
+      "url": "https://github.com/earayu/Mingle",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Local-first open-source (MIT) runtime that brings the coding agent you already use (Claude Code, Codex, OpenCode, Kimi Code) into WeChat, Feishu, DingTalk, Slack, Discord, Telegram, GitHub, and iMessage \u2014 one agent, one shared `MEMORY.md`, parallel background tasks, no Mingle server",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "trina-ax",
+      "name": "Trina AX",
+      "url": "https://github.com/trina-app/trina-ax",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted team workspace that runs Claude Code and Codex on shared company files and team skills, with folder permissions checked per person",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "varin",
+      "name": "Varin",
+      "url": "https://github.com/Astrmira/Varin",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source personal AI agent that handles tasks directly or coordinates other agents, using files, browsers, and connected computers. Supports memory, scheduling, MCP tools, and self-hosting with user-selected models",
+      "ourReview": "",
+      "categories": [
+        "productivity"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "sourceweft",
+      "name": "SourceWeft",
+      "url": "https://github.com/SourceWeft/SourceWeft",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source, self-hostable AI workstation built on LangGraph and Deep Agents, with sub-agent delegation, agent skills, MCP tools, sandboxed execution, and a cited knowledge base; web and desktop clients",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "crow-llm-wiki",
+      "name": "CROW: LLM Wiki",
+      "url": "https://github.com/crow-hq/llm-wiki-v2",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Long-term memory for AI agents as a Markdown wiki you can read. A small typed classifier, not the LLM, decides which folder and note each fact or document merges into, so filing takes about a third of the LLM tokens of LLM routing; recall answers with cited notes. MCP server for Claude Code, Code...",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "clickhouse-loom",
+      "name": "ClickHouse Loom",
+      "url": "https://github.com/ClickHouse/loom",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted shared memory, document search and a code index for agents, with namespaces and roles for sharing one server",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "ghost-in-the-droid",
+      "name": "Ghost in the Droid",
+      "url": "https://github.com/ghost-in-the-droid/android-agent",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Open-source (MIT) MCP server and Python library that lets an AI agent drive a real Android phone over ADB, with 66 tools, a Skill Hub of 117 skills for 113 apps that replay routes with no LLM, and human-in-the-loop captcha solving",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-03",
+      "lastChecked": "2026-12-03",
       "source": "scraper-kyrolabs"
     }
   ]
