@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T03:34:35.106171+00:00",
+  "lastUpdated": "2026-12-09T20:21:35.874187+00:00",
   "agents": [
     {
       "id": "buffer",
@@ -56604,6 +56604,90 @@
       "founded": "",
       "addedDate": "2026-12-03",
       "lastChecked": "2026-12-03",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "bello",
+      "name": "Bello",
+      "url": "https://github.com/Makson179/Bello",
+      "verified": false,
+      "trustScore": 0,
+      "description": "CLI coding harness that pairs a coding agent with optional runtime supervisor, completion reviewer and adversary roles, each configured separately, plus an optional local model that shortens tool output before the agent reads it",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "rudder",
+      "name": "Rudder",
+      "url": "https://github.com/Undertone0809/rudder",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Local agent harness for self-improving agent teams, with durable goals, issues, approval gates, execution traces and reusable skills",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-09",
+      "lastChecked": "2026-12-09",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "api-anything",
+      "name": "API Anything",
+      "url": "https://github.com/goodnight000/api-anything",
+      "verified": false,
+      "trustScore": 0,
+      "description": "CLI, library and MCP server that learns a website's own requests from two page loads and replays them as JSON for agents",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-09",
+      "lastChecked": "2026-12-09",
       "source": "scraper-kyrolabs"
     }
   ]
