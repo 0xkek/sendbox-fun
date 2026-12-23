@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T05:33:45.661987+00:00",
+  "lastUpdated": "2026-12-23T13:27:23.305907+00:00",
   "agents": [
     {
       "id": "buffer",
@@ -56688,6 +56688,426 @@
       "founded": "",
       "addedDate": "2026-12-09",
       "lastChecked": "2026-12-09",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "stigmer",
+      "name": "Stigmer",
+      "url": "https://github.com/stigmer/stigmer",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Backend for in-product agents that gives each of your customers an agent with its own computer and isolated data",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "mainplane",
+      "name": "Mainplane",
+      "url": "https://github.com/mainplane-ai/mainplane",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Agent harness and multi-machine workspace where an orchestrator bot splits project work across subagents on your own machines",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "agent-inspect",
+      "name": "agent-inspect",
+      "url": "https://github.com/rajudandigam/agent-inspect",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Records TypeScript agent runs locally, compares tool calls and checks for missing steps in CI",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "agentleak",
+      "name": "AgentLeak",
+      "url": "https://github.com/yagobski/agentleak",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Privacy testing for LLM agents that audits the whole execution trace for leaked personal data and secrets",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "traceroot",
+      "name": "traceroot",
+      "url": "https://github.com/traceroot-ai/traceroot",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Agent observability platform that traces model and tool calls, flags failing production runs and verifies fixes with evals",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "reformed-agent",
+      "name": "Reformed Agent",
+      "url": "https://github.com/yungSNAT/reformed-agent",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Rust agent runtime for the command line, a terminal UI or chat platforms, with resumable sessions and subagents",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "openqodex",
+      "name": "OpenQodex",
+      "url": "https://github.com/openqodex/openqodex",
+      "verified": false,
+      "trustScore": 0,
+      "description": "AI code review that checks a change before you push and reviews pull requests in your own CI, with a code graph of your repository",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "intentic",
+      "name": "intentic",
+      "url": "https://github.com/intentic/intentic",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Workspace for running coding agents in parallel, each in a Docker sandbox on its own git worktree, holding its change until you have reviewed the diff",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "hub",
+      "name": "Hub",
+      "url": "https://github.com/icons8/hub",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted hub that runs many AI coding agent sessions at once, hands out the work and brings you only the decisions in the browser or Telegram",
+      "ourReview": "",
+      "categories": [
+        "coding"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "loupist",
+      "name": "Loupist",
+      "url": "https://github.com/loupistai/loupist",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Local-first agent workspace for investment research, where agents build a cited knowledge graph and Markdown wiki, write local data collectors, and run scheduled briefs",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "pots",
+      "name": "Pots",
+      "url": "https://github.com/Crokily/pi-durable-bot",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted personal agent that runs as a bot in your team chat apps, carries out tasks on your own machine, and hands the screen back to you when a step needs a person",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "guaardvark",
+      "name": "Guaardvark",
+      "url": "https://github.com/guaardvark/guaardvark",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted AI studio on a local Ollama with screen, browser and coding agents, an MCP server and client, and image, video and music generation on your own GPU",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "agent-barn",
+      "name": "Agent Barn",
+      "url": "https://github.com/aai-labs/agent-barn",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted control plane that runs AI agents on your own Kubernetes cluster and records every conversation, tool call and cost",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "craftbot",
+      "name": "CraftBot",
+      "url": "https://github.com/CraftOS-dev/CraftBot",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Self-hosted general agent that plans and carries out tasks, keeps memory, and builds and operates small apps of its own to work with you",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
+      "source": "scraper-kyrolabs"
+    },
+    {
+      "id": "lusor",
+      "name": "Lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "verified": false,
+      "trustScore": 0,
+      "description": "Mobile automation harness for running AI agents on real iPhone and Android devices",
+      "ourReview": "",
+      "categories": [
+        "dev-tools"
+      ],
+      "subcategories": [],
+      "bestFor": [],
+      "platforms": [],
+      "pricingModel": "unknown",
+      "pricingFrom": "See website",
+      "pricingNote": "",
+      "stats": {
+        "users": "N/A",
+        "keyMetric": "N/A",
+        "timeSaved": "N/A"
+      },
+      "affiliateLink": null,
+      "founded": "",
+      "addedDate": "2026-12-23",
+      "lastChecked": "2026-12-23",
       "source": "scraper-kyrolabs"
     }
   ]
